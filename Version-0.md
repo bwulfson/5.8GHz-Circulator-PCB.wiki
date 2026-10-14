@@ -1,1 +1,0 @@
-Version 0 was the "points on the board" design. All we intended to accomplish with this is to get some footprint and symbols libraries created, get a rough idea of the layout, and some experience with kicad.
