@@ -1,5 +1,5 @@
 Welcome to the 5.8GHz-Circulator-PCB wiki!
-This wiki goes over some of research and designs of each version/type.
+This wiki goes over some of research and designs of each version/type. The releases are simply archives of each step of the way.
 
 For PCB Design Info, schematics, and issues, visit [PCB Designs](https://github.com/bwulfson/5.8GHz-Circulator-PCB/wiki/PCB-Designs)
 
