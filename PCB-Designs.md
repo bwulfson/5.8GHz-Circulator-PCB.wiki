@@ -23,8 +23,8 @@ This page contains an overview of our PCB design.
   - Need to fix the footprint files for Circulator and Amplifier to connect the middle pads correctly. 
     - The circulator bottom pad doesnt need to be connected to ground, but should have thermal vias 
     - The Amplifier pad needs to be connected to the next ground layer. Ideally the ground pour can snake around some of the pins like in the datasheet example layout
-  - Need to add pi-network impedance match pads near port 1 of the circulator closest to the amplifier. Need a way to finely tune the impedance match to minimize oscillation and feedback loops
-  - Need to investigate the phase relationship between in/out signals from the RF Port. The trace lengths explored in this design may not be ideal. 
+- Need to add pi-network impedance match pads near port 1 of the circulator closest to the amplifier. Need a way to finely tune the impedance match to minimize oscillation and feedback loops
+- Need to investigate the phase relationship between in/out signals from the RF Port. The trace lengths explored in this design may not be ideal. 
 ---
 ## Version 1.A - Measurement Board
 ### Goals and Features 
