@@ -1,12 +1,11 @@
 This page contains an overview of our PCB design.
 
 **Note**
-: *Version x.A* is the measurement board type with two circulators. 
-: *Version x.B* is a finalized version of the board design to connect to an antenna, or have one embedded.
+: *Version x.A* is the measurement board type with two circulators and *Version x.B* is a finalized version of the board design to connect to an antenna, or have one embedded.
 
 ---
 ## Version 0
-![REV0 PCB](https://www.github.com/bwulfson/5.8GHz-Circulator-PCB/docs/images/PCBFrontPage.png)
+![REV0 PCB](https://github.com/bwulfson/5.8GHz-Circulator-PCB/blob/master/docs/images/PCBFrontPage.png)
 ### Goals
 - Get a feel for software(s)
 - Put simulation and calculation data in a real design
